@@ -1,0 +1,50 @@
+body {margin: 0; padding: 0; background-color: green; font: normal 90% "times new roman", sans-serif; color: blue;}
+h1 {padding: 35px; margin: 0;background-color: green; font-weight: bold; letter-spacing: -2px; color: #ffffff;}
+h2 {margin: 2px; margin-left: 0;font-weight: normal; letter-spacing: -1px; color: blue;}
+
+p {text-align: justify;}
+
+p.tengah {text-align: center;}
+
+.td_konten {
+background-color: #FFFFFF; 
+}
+
+.td_bullet{
+
+}
+
+.td_menu{
+padding-left : 15px;
+padding-right : 25px;
+border: solid 1px #c0c0b0; 
+background-color: #c0c0b0; 
+color: black;
+width: 200px;
+height:500px;
+}
+
+.td_konten_atas{
+border: solid 1px #c0c0b0; 
+background-color: #c0c0b0; 
+color: #2f4860;
+}
+
+.judul {background-color: orange; margin: 0; padding: 0; padding-left: 0px; color: #2f4860;border-bottom: solid 1px #2f4860;}
+.judul_menu {background-color: #c0c0b0; margin: 0; padding: 0; padding-left: 0px; color: #2f4860;border-bottom: solid 1px #2f4860;}
+.footer {border: solid 30px #2f4860; text-align: right; background-color: #2f4860; color: #ffffff;}
+
+ul {width: 90%; margin: 0; padding-left: 20px;}
+li {margin-top: 0px; margin-bottom: 5px;}
+
+a{
+text-decoration:none;
+}
+
+
+.table {border: 2px solid #2f4860;border-collapse:collapse;width:98%}
+.table td {background: #fff 0 -1600px;font-size:20px;padding:1px;border: 1px solid #fff;height:25px;}
+.table th {text-align:left;border: 1px solid #fff}
+.table thead th {color:#fff;font-size:11px;text-align:center;background: #2f4860 0 -1300px;padding: 15px 6px}
+.table tbody th {color:#fff;font-size:11px;text-align:center;background: #2f4860 0 -1400px;padding: 10px}
+
